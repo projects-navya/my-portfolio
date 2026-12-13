@@ -12,8 +12,8 @@ import {
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="bg-[#0b1b34] text-white py-20 px-6">
-      <div className="max-w-6xl mx-auto">
+    <section id="contact" className="bg-[#0b1b34] text-white py-10 px-38">
+      <div className="max-w-7xl mx-auto">
 
         {/* Heading */}
         <div className="text-center mb-14">

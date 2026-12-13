@@ -41,7 +41,7 @@ export default function Navbar() {
         {/* RESUME BUTTON */}
         <div className="hidden md:block">
           <a
-            href="/Navya_Meghana_P_Resume.pdf"
+            href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 py-2.5 rounded-lg bg-cyan-400 text-[#0b1b34] font-bold hover:bg-cyan-300 hover:-translate-y-1 transition-all duration-300 shadow-lg shadow-cyan-400/20"
@@ -105,7 +105,7 @@ export default function Navbar() {
             ))}
 
             <a
-              href="/Navya_Meghana_P_Resume.pdf"
+              href="resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setIsOpen(false)}

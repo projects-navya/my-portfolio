@@ -11,7 +11,7 @@ export const projects = [
 
   {
     title: "Kalyana Vennila",
-    image: "/projects/kalyana.png",
+    image: "/projects/kv/Home Page - 1.png",
     desc: "A matrimony platform with user registration, profile creation, partner preferences, email OTP verification, secure file uploads, and admin dashboard.",
     tech: "React.js, Node.js, Express.js, MongoDB",
     live: "https://kalyanavennila.com/",
@@ -20,7 +20,7 @@ export const projects = [
 
   {
     title: "Abi's Galaxy Enterprises",
-    image: "/projects/abis-galaxy.png",
+    image: "/projects/ag/Home Page - 1.png",
     desc: "A business consulting website featuring service pages, online course listings, and a consultation enquiry form.",
     tech: "React.js, Redux, Node.js, Express.js, MongoDB",
     live: "https://abisgalaxy.in/",
@@ -29,7 +29,7 @@ export const projects = [
 
   {
     title: "Rajiv Mittal - Author Website",
-    image: "/projects/rajiv-mittal.png",
+    image: "/projects/rm/Home Page.png",
     desc: "An author website featuring book listings, registration forms, and direct purchase links to Amazon.",
     tech: "Next.js, Node.js, PostgreSQL, Tailwind CSS",
     live: "https://www.rajivmittal.com/",

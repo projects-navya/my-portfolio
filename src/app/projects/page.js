@@ -4,8 +4,8 @@ import { projects } from "./projectsData";
 
 export default function ProjectsSection() {
   return (
-    <section id="projects" className="bg-[#0b1b34] text-white py-20 px-6">
-      <div className="max-w-6xl mx-auto">
+    <section id="projects" className="bg-[#0b1b34] text-white py-10 px-38">
+      <div className="max-w-7xl mx-auto">
 
         {/* HEADING */}
         <div className="text-center mb-14">
@@ -31,16 +31,16 @@ export default function ProjectsSection() {
           {projects.map((project) => (
             <div
               key={project.title}
-              className="group bg-[#142944] border border-[#29415e] rounded-2xl overflow-hidden hover:border-cyan-400 hover:-translate-y-2 transition-all duration-300 shadow-lg"
+              className="group bg-[#142944] border border-[#29415e] rounded-2xl  hover:border-cyan-400 hover:-translate-y-2 transition-all duration-300 shadow-lg"
             >
 
               {/* PROJECT IMAGE */}
-              <div className="relative w-full h-56 sm:h-64 overflow-hidden bg-[#081629]">
+              <div className="relative w-full h-56 sm:h-64  bg-[#081629]">
                 <Image
                   src={project.image}
                   alt={`${project.title} website screenshot`}
                   fill
-                  sizes="(max-width: 640px) 100vw, 50vw"
+                  sizes="(max-width: 540px) 80vw, 40vw"
                   className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
 
@@ -82,7 +82,7 @@ export default function ProjectsSection() {
                     Visit Website ↗
                   </a>
 
-                  {project.github && (
+                  {/* {project.github && (
                     <a
                       href={project.github}
                       target="_blank"
@@ -91,7 +91,7 @@ export default function ProjectsSection() {
                     >
                       GitHub ↗
                     </a>
-                  )}
+                  )} */}
 
                 </div>
               </div>

@@ -3,20 +3,20 @@ import React from "react";
 
 const About = () => {
   return (
-    <section id="about" className="py-20 px-6 bg-[#0b1b34] text-white">
-      <div className="max-w-5xl mx-auto">
+    <section id="about" className="py-10 px-38 bg-[#0b1b34] text-white">
+      <div className="max-w-7xl mx-auto">
 
         <div className="text-center mb-12">
-          <p className="text-cyan-400 font-semibold tracking-widest uppercase text-sm mb-2">
+          {/* <p className="text-cyan-400 font-semibold tracking-widest uppercase text-sm mb-2">
             Get to Know Me
-          </p>
+          </p> */}
           <h2 className="text-3xl md:text-4xl font-bold">
             About <span className="text-cyan-400">Me</span>
           </h2>
           <div className="w-20 h-1 bg-cyan-400 mx-auto mt-4 rounded-full"></div>
         </div>
 
-        <div className="bg-[#142944] border border-[#29415e] rounded-2xl p-7 md:p-10 shadow-lg">
+        <div className="bg-[#142944] border border-[#29415e] rounded-2xl p-7 md:p-8 shadow-lg">
           <h3 className="text-2xl font-bold mb-5">
             Full Stack <span className="text-cyan-400">Developer</span>
           </h3>

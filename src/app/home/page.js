@@ -14,22 +14,22 @@ const BannerSection = () => {
       {/* HOME SECTION */}
       <section
         id="home"
-        className="relative overflow-hidden bg-[#0b1b34] text-white"
+        className="relative  bg-[#0b1b34] text-white"
       >
         {/* Background Effects */}
         <div className="absolute top-10 left-10 w-72 h-72 bg-cyan-400/10 rounded-full blur-3xl"></div>
         <div className="absolute bottom-0 right-0 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl"></div>
 
-        <div className="relative max-w-6xl mx-auto min-h-[600px] flex flex-col-reverse md:flex-row items-center justify-between gap-12 px-6 py-20">
+        <div className="relative max-w-7xl mx-auto min-h-[600px] flex flex-col-reverse md:flex-row items-center justify-between gap-12 px-6 py-10">
 
           {/* LEFT CONTENT */}
           <div className="flex-1 text-center md:text-left">
 
-            <p className="text-cyan-400 font-semibold tracking-widest uppercase text-sm mb-4">
+            {/* <p className="text-cyan-400 font-semibold tracking-widest uppercase text-sm mb-4">
               Welcome to My Portfolio
-            </p>
+            </p> */}
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-5">
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-5">
               Hi, I'm
               <span className="block text-cyan-400 mt-2">
                 Navya Meghana
@@ -58,7 +58,7 @@ const BannerSection = () => {
               </a>
 
               <a
-                href="/Navya_Meghana_P_Resume.pdf"
+                href="/resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-7 py-3 rounded-lg border border-cyan-400 text-cyan-400 font-semibold hover:bg-cyan-400 hover:text-[#0b1b34] hover:-translate-y-1 transition-all duration-300"

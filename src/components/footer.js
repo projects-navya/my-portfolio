@@ -10,7 +10,7 @@ import {
 
 export default function Footer() {
   return (
-    <footer className="bg-[#081629] text-white px-6 pt-10 pb-6 border-t border-[#29415e]">
+    <footer className="bg-[#081629] text-white px-6 pt-6 pb-6 border-t border-[#29415e]">
       <div className="max-w-6xl mx-auto">
 
         {/* Footer Content */}
