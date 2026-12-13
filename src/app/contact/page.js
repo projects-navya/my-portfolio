@@ -6,17 +6,18 @@ import {
   FaPhoneAlt,
   FaMapMarkerAlt,
   FaPaperPlane,
-  FaLinkedinIn,
-  FaGithub,
 } from "react-icons/fa";
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="bg-[#0b1b34] text-white py-10 px-38">
-      <div className="max-w-7xl mx-auto">
+    <section
+      id="contact"
+      className="bg-[#0b1b34] text-white py-12 sm:py-14 lg:py-16"
+    >
+      <div className="w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
 
         {/* Heading */}
-        <div className="text-center mb-14">
+        <div className="text-center mb-12 sm:mb-14">
           <p className="text-cyan-400 uppercase tracking-[4px] text-sm font-semibold mb-3">
             Get In Touch
           </p>
@@ -33,15 +34,17 @@ export default function ContactSection() {
         </div>
 
         {/* Contact Cards */}
-        <div className="grid md:grid-cols-3 gap-6 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 mb-10 sm:mb-12">
 
           {/* Email */}
-          <div className="group bg-[#142944] border border-[#29415e] rounded-2xl p-7 text-center shadow-lg hover:border-cyan-400 hover:-translate-y-2 transition-all duration-300">
+          <div className="group bg-[#142944] border border-[#29415e] rounded-2xl p-6 sm:p-7 text-center shadow-lg hover:border-cyan-400 hover:-translate-y-2 transition-all duration-300">
             <div className="w-14 h-14 mx-auto rounded-xl bg-cyan-400/10 flex items-center justify-center mb-5 group-hover:bg-cyan-400 transition-all duration-300">
               <FaEnvelope className="text-cyan-400 text-2xl group-hover:text-[#0b1b34]" />
             </div>
 
-            <h3 className="text-lg font-bold mb-2">Email Address</h3>
+            <h3 className="text-lg font-bold mb-2">
+              Email Address
+            </h3>
 
             <a
               href="mailto:navyapadala1995@email.com"
@@ -52,12 +55,14 @@ export default function ContactSection() {
           </div>
 
           {/* Phone */}
-          <div className="group bg-[#142944] border border-[#29415e] rounded-2xl p-7 text-center shadow-lg hover:border-cyan-400 hover:-translate-y-2 transition-all duration-300">
+          <div className="group bg-[#142944] border border-[#29415e] rounded-2xl p-6 sm:p-7 text-center shadow-lg hover:border-cyan-400 hover:-translate-y-2 transition-all duration-300">
             <div className="w-14 h-14 mx-auto rounded-xl bg-cyan-400/10 flex items-center justify-center mb-5 group-hover:bg-cyan-400 transition-all duration-300">
               <FaPhoneAlt className="text-cyan-400 text-2xl group-hover:text-[#0b1b34]" />
             </div>
 
-            <h3 className="text-lg font-bold mb-2">Phone Number</h3>
+            <h3 className="text-lg font-bold mb-2">
+              Phone Number
+            </h3>
 
             <a
               href="tel:9951689252"
@@ -68,12 +73,14 @@ export default function ContactSection() {
           </div>
 
           {/* Location */}
-          <div className="group bg-[#142944] border border-[#29415e] rounded-2xl p-7 text-center shadow-lg hover:border-cyan-400 hover:-translate-y-2 transition-all duration-300">
+          <div className="group bg-[#142944] border border-[#29415e] rounded-2xl p-6 sm:p-7 text-center shadow-lg hover:border-cyan-400 hover:-translate-y-2 transition-all duration-300 sm:col-span-2 lg:col-span-1">
             <div className="w-14 h-14 mx-auto rounded-xl bg-cyan-400/10 flex items-center justify-center mb-5 group-hover:bg-cyan-400 transition-all duration-300">
               <FaMapMarkerAlt className="text-cyan-400 text-2xl group-hover:text-[#0b1b34]" />
             </div>
 
-            <h3 className="text-lg font-bold mb-2">Location</h3>
+            <h3 className="text-lg font-bold mb-2">
+              Location
+            </h3>
 
             <p className="text-gray-400 text-sm">
               Telangana, Hyderabad, India
@@ -83,14 +90,14 @@ export default function ContactSection() {
         </div>
 
         {/* Contact Form */}
-        <div className="max-w-3xl mx-auto bg-[#142944] border border-[#29415e] rounded-2xl p-6 md:p-10 shadow-xl">
+        <div className="w-full max-w-3xl mx-auto bg-[#142944] border border-[#29415e] rounded-2xl p-5 sm:p-7 md:p-10 shadow-xl">
 
           <div className="text-center mb-8">
-           <h3 className="text-2xl font-bold mb-2">
-  Let&apos;s Work <span className="text-cyan-400">Together</span>
-</h3>
+            <h3 className="text-xl sm:text-2xl font-bold mb-2">
+              Let&apos;s Work <span className="text-cyan-400">Together</span>
+            </h3>
 
-            <p className="text-gray-400 text-sm">
+            <p className="text-gray-400 text-sm leading-6">
               Have a job opportunity or project in mind? Send me a message.
             </p>
           </div>
@@ -165,8 +172,6 @@ export default function ContactSection() {
             </div>
           </form>
         </div>
-
-        
 
       </div>
     </section>

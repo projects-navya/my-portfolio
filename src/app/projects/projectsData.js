@@ -22,7 +22,7 @@ export const projects = [
     title: "Abi's Galaxy Enterprises",
     image: "/projects/ag/Home Page - 1.png",
     desc: "A business consulting website featuring service pages, online course listings, and a consultation enquiry form.",
-    tech: "React.js, Redux, Node.js, Express.js, MongoDB",
+    tech: "React.js, Node.js, Express.js, MongoDB",
     live: "https://abisgalaxy.in/",
     github: "https://github.com/projects-navya/abisgalaxy-client",
   },

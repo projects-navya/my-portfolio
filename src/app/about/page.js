@@ -3,8 +3,8 @@ import React from "react";
 
 const About = () => {
   return (
-    <section id="about" className="py-10 px-38 bg-[#0b1b34] text-white">
-      <div className="max-w-7xl mx-auto">
+  <section id="about" className="bg-[#0b1b34] text-white py-12 sm:py-14 lg:py-16">
+  <div className="w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
 
         <div className="text-center mb-12">
           {/* <p className="text-cyan-400 font-semibold tracking-widest uppercase text-sm mb-2">

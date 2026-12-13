@@ -43,8 +43,8 @@ export default function SkillsSection() {
   ];
 
   return (
-    <section id="skills" className="bg-[#0b1b34] text-white py-10 px-38">
-      <div className="max-w-7xl mx-auto">
+  <section id="skills" className="bg-[#0b1b34] text-white py-12 sm:py-14 lg:py-16">
+  <div className="w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
 
         {/* Heading */}
         <div className="text-center mb-14">

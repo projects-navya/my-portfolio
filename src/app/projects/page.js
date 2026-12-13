@@ -4,8 +4,8 @@ import { projects } from "./projectsData";
 
 export default function ProjectsSection() {
   return (
-    <section id="projects" className="bg-[#0b1b34] text-white py-10 px-38">
-      <div className="max-w-7xl mx-auto">
+    <section id="projects" className="bg-[#0b1b34] text-white py-12 sm:py-14 lg:py-16">
+  <div className="w-full max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
 
         {/* HEADING */}
         <div className="text-center mb-14">
@@ -41,7 +41,7 @@ export default function ProjectsSection() {
                   alt={`${project.title} website screenshot`}
                   fill
                   sizes="(max-width: 540px) 80vw, 40vw"
-                  className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                  className="object-center  group-hover:scale-105 transition-transform duration-500"
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0b1b34]/30 to-transparent"></div>
