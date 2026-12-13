@@ -5,7 +5,7 @@ export const projects = [
     image: "/projects/portfolio.png",
     desc: "A personal portfolio website showcasing my professional profile, development skills, projects, and contact information with a responsive design.",
     tech: "Next.js, Tailwind CSS, JavaScript",
-    live: "https://your-portfolio-link.com",
+    live: "https://my-portfolio-u5rz.netlify.app/",
     github: "https://github.com/projects-navya/my-portfolio",
   },
 
