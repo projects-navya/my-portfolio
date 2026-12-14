@@ -102,23 +102,35 @@ export default function ContactSection() {
             </p>
           </div>
 
+          {/* FormSubmit Email Form */}
           <form
-            action="https://formsubmit.co/navyapadala1995@email.com"
+            action="https://formsubmit.co/navyapadala1995@gmail.com"
             method="POST"
             className="space-y-5"
           >
+
+            {/* Email Subject */}
             <input
               type="hidden"
               name="_subject"
               value="New Portfolio Contact Message"
             />
 
+            {/* Spam Protection */}
             <input
               type="hidden"
               name="_captcha"
               value="true"
             />
 
+            {/* Email Format */}
+            <input
+              type="hidden"
+              name="_template"
+              value="table"
+            />
+
+            {/* Name */}
             <div>
               <label className="block text-sm text-gray-300 mb-2">
                 Your Name
@@ -133,6 +145,7 @@ export default function ContactSection() {
               />
             </div>
 
+            {/* Email */}
             <div>
               <label className="block text-sm text-gray-300 mb-2">
                 Your Email
@@ -147,6 +160,7 @@ export default function ContactSection() {
               />
             </div>
 
+            {/* Message */}
             <div>
               <label className="block text-sm text-gray-300 mb-2">
                 Your Message
@@ -161,15 +175,17 @@ export default function ContactSection() {
               ></textarea>
             </div>
 
+            {/* Submit Button */}
             <div className="text-center pt-2">
               <button
                 type="submit"
-                className="inline-flex items-center justify-center gap-3 bg-cyan-500 text-[#0b1b34] font-bold px-8 py-3 rounded-xl hover:bg-cyan-400 hover:scale-105 transition-all duration-300 shadow-lg shadow-cyan-500/20"
+                className="inline-flex cursor-pointer items-center justify-center gap-3 bg-cyan-500 text-[#0b1b34] font-bold px-8 py-3 rounded-xl hover:bg-cyan-400 hover:scale-105 transition-all duration-300 shadow-lg shadow-cyan-500/20"
               >
                 Send Message
                 <FaPaperPlane />
               </button>
             </div>
+
           </form>
         </div>
 
